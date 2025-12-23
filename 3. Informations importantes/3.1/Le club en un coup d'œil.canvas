@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"587ca2931bb2d804","x":-800,"y":-70,"width":250,"height":60,"color":"1","type":"text","text":"Résumé des informations importantes"},
+		{"id":"53b9aaa9ddf84049","x":-960,"y":47,"width":440,"height":833,"type":"file","file":"1. Présentation du club de basket de Saint Amour/1.1 Présentation/Tout savoir sur le club.md"},
+		{"id":"0a2f25bcdf34c7ad","x":-1480,"y":420,"width":400,"height":420,"type":"file","file":"1. Présentation du club de basket de Saint Amour/1.1 Présentation/Tout savoir sur le club.md"},
+		{"id":"519db95a42e69f45","x":-520,"y":-566,"width":400,"height":461,"type":"file","file":"1. Présentation du club de basket de Saint Amour/1.1 Présentation/Tout savoir sur le club.md"},
+		{"id":"bc6bbff819b520c2","x":-440,"y":-10,"width":400,"height":919,"type":"file","file":"1. Présentation du club de basket de Saint Amour/1.1 Présentation/Tout savoir sur le club.md"},
+		{"id":"ce9de25ac05277e1","x":40,"y":-252,"width":600,"height":599,"type":"file","file":"1. Présentation du club de basket de Saint Amour/1.1 Présentation/Tout savoir sur le club.md"},
+		{"id":"c2b10d775a690fe2","type":"file","file":"3. Informations importantes/3.1/Schéma des catégories de basket.md","x":-1480,"y":-421,"width":400,"height":702}
+	],
+	"edges":[
+		{"id":"7b779749d4cfe594","fromNode":"587ca2931bb2d804","fromSide":"top","toNode":"c2b10d775a690fe2","toSide":"top"},
+		{"id":"9112a63fbe0368b0","fromNode":"587ca2931bb2d804","fromSide":"top","toNode":"519db95a42e69f45","toSide":"top"},
+		{"id":"15cb9f92342f5ed8","fromNode":"587ca2931bb2d804","fromSide":"top","toNode":"53b9aaa9ddf84049","toSide":"top"},
+		{"id":"f3b8aa4f5a0bbe19","fromNode":"587ca2931bb2d804","fromSide":"top","toNode":"ce9de25ac05277e1","toSide":"top"},
+		{"id":"181ba9cfe34bf151","fromNode":"587ca2931bb2d804","fromSide":"top","toNode":"bc6bbff819b520c2","toSide":"top"},
+		{"id":"b2a85a888da46007","fromNode":"587ca2931bb2d804","fromSide":"top","toNode":"0a2f25bcdf34c7ad","toSide":"top"}
+	]
+}
